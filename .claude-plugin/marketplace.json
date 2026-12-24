@@ -77,8 +77,8 @@
       "source": {
         "source": "url",
         "url": "https://github.com/littlebearapps/plainspoken.git",
-        "ref": "v0.13.0",
-        "sha": "73dc9084316cac05bbeecc411bcaa45f0b001e0c"
+        "ref": "v0.13.1",
+        "sha": "c01641fea488e70d38cf9e309601b5d2935408a9"
       },
       "description": "Write like a person, not an AI: anti-AI-tells engine with isolated judges, voice profiles, plain language, claims integrity and built-in kaizen.",
       "category": "writing",
